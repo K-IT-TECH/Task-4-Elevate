@@ -1,0 +1,11 @@
+/* Original desktop-only styles */
+body { margin:0; font-family:system-ui,sans-serif; background:#f3f8f2; color:#173321; }
+nav { display:flex; gap:40px; width:1100px; margin:0 auto; padding:20px 0; }
+nav strong { margin-right:auto; }
+a { color:#1d6b3a; }
+main { width:1100px; margin:0 auto; }
+h1 { font-size:56px; }
+img { width:1100px; }
+.row { display:flex; gap:25px; }
+article { width:350px; flex-shrink:0; background:#fff; border-top:4px solid #1d6b3a; }
+article h2, article p { margin:16px; }

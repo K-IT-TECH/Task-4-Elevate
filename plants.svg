@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+<rect width="1100" height="360" fill="#dcebd8"/><rect y="300" width="1100" height="20" fill="#8a6a45"/>
+<g fill="#2f7d46"><ellipse cx="250" cy="160" rx="35" ry="90"/><circle cx="550" cy="170" r="75"/><path d="M850 70l35 160h-70z"/></g>
+<g fill="#b85c38"><path d="M190 220h120l-20 80h-80zM490 220h120l-20 80h-80zM790 220h120l-20 80h-80z"/></g>
+</svg>
